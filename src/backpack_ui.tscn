@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://be12gederqcl0"]
+
+[ext_resource type="Script" uid="uid://c6qmpsc45vsur" path="res://src/backpack_uiCode.gd" id="1_l7l20"]
+
+[node name="BackpackUI" type="Control" unique_id=2009731079]
+visible = false
+layout_mode = 3
+anchor_right = 0.113000005
+anchor_bottom = 0.15200001
+offset_right = -130.17601
+offset_bottom = -98.49601
+script = ExtResource("1_l7l20")
+
+[node name="BackpackPanel" type="PanelContainer" parent="." unique_id=529154495]
+layout_mode = 0
+offset_left = 719.0
+offset_top = 374.0
+offset_right = 1096.0
+offset_bottom = 584.0
+
+[node name="ItemList" type="VBoxContainer" parent="BackpackPanel" unique_id=277300968]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="BackpackPanel" unique_id=1479016665]
+layout_mode = 2
+text = "背包"

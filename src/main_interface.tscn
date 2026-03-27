@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dn6jhr52y6krn"]
+
+[ext_resource type="PackedScene" uid="uid://bkh0ow8m1488k" path="res://src/map.tscn" id="1_ypcn5"]
+[ext_resource type="PackedScene" uid="uid://blsvcflfekghc" path="res://src/npc.tscn" id="2_7emee"]
+[ext_resource type="PackedScene" uid="uid://ceumyk31p1m8y" path="res://src/player.tscn" id="3_egu74"]
+[ext_resource type="Script" uid="uid://diooe1uabl0kp" path="res://src/playerCode.gd" id="4_egu74"]
+[ext_resource type="PackedScene" uid="uid://cmcd641uvdd64" path="res://src/item.tscn" id="5_bfr4u"]
+[ext_resource type="PackedScene" uid="uid://be12gederqcl0" path="res://src/backpack_ui.tscn" id="6_6vcgg"]
+
+[node name="MainInterface" type="Node2D" unique_id=930721756]
+
+[node name="map" parent="." unique_id=99176482 instance=ExtResource("1_ypcn5")]
+
+[node name="npc" parent="." unique_id=100634147 instance=ExtResource("2_7emee")]
+position = Vector2(29, 228)
+
+[node name="Player" parent="." unique_id=1948072082 instance=ExtResource("3_egu74")]
+position = Vector2(12, 453)
+script = ExtResource("4_egu74")
+
+[node name="Item" parent="." unique_id=949408714 instance=ExtResource("5_bfr4u")]
+position = Vector2(421, 199)
+
+[node name="BackpackUI" parent="." unique_id=2009731079 instance=ExtResource("6_6vcgg")]
+offset_left = 15.0
+offset_top = 5.0
+offset_right = 15.0
+offset_bottom = 5.0

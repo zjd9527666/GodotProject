@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://bkh0ow8m1488k"]
+
+[ext_resource type="Texture2D" uid="uid://1ayklfonue75" path="res://picture/Tiles/tile_0002.png" id="1_oj516"]
+[ext_resource type="Texture2D" uid="uid://cwou2o4x5xc3x" path="res://picture/Tiles/tile_0001.png" id="2_1g6gp"]
+[ext_resource type="Texture2D" uid="uid://c3pri1klpyok5" path="res://picture/Tiles/tile_0003.png" id="3_58rxt"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_ha3fa"]
+a = Vector2(-7, -9.154228)
+b = Vector2(222, -9.154228)
+
+[node name="map" type="Node2D" unique_id=99176482]
+
+[node name="Tile0005" type="StaticBody2D" parent="." unique_id=2033888758]
+texture_filter = 1
+position = Vector2(35, 614)
+scale = Vector2(5, 5.025)
+
+[node name="Tile0009" type="Sprite2D" parent="Tile0005" unique_id=1205304570]
+texture_filter = 1
+position = Vector2(125.600006, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0007" type="Sprite2D" parent="Tile0005" unique_id=1382115302]
+texture_filter = 1
+position = Vector2(89.6, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Sprite2D" type="Sprite2D" parent="Tile0005" unique_id=1569041617]
+texture = ExtResource("2_1g6gp")
+
+[node name="Tile0002" type="Sprite2D" parent="Tile0005" unique_id=1572212419]
+texture_filter = 1
+position = Vector2(18, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0003" type="Sprite2D" parent="Tile0005" unique_id=659432821]
+texture_filter = 1
+position = Vector2(36, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0006" type="Sprite2D" parent="Tile0005" unique_id=1849470905]
+texture_filter = 1
+position = Vector2(71.6, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0004" type="Sprite2D" parent="Tile0005" unique_id=72929828]
+texture_filter = 1
+position = Vector2(53.8, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0008" type="Sprite2D" parent="Tile0005" unique_id=1185955553]
+texture_filter = 1
+position = Vector2(107.6, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0010" type="Sprite2D" parent="Tile0005" unique_id=1843217390]
+texture_filter = 1
+position = Vector2(143.2, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0011" type="Sprite2D" parent="Tile0005" unique_id=1278910304]
+texture_filter = 1
+position = Vector2(160.40001, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0012" type="Sprite2D" parent="Tile0005" unique_id=73376093]
+texture_filter = 1
+position = Vector2(178.40001, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0013" type="Sprite2D" parent="Tile0005" unique_id=1976841155]
+texture_filter = 1
+position = Vector2(196.2, 0)
+texture = ExtResource("1_oj516")
+
+[node name="Tile0014" type="Sprite2D" parent="Tile0005" unique_id=1356504080]
+texture_filter = 1
+position = Vector2(214.90001, 0)
+scale = Vector2(1.144444, 1)
+texture = ExtResource("3_58rxt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tile0005" unique_id=418036519]
+position = Vector2(-0.39999998, 3.58209)
+shape = SubResource("SegmentShape2D_ha3fa")

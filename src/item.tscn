@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cmcd641uvdd64"]
+
+[ext_resource type="Script" uid="uid://g6lmfq68xnix" path="res://src/itemCode.gd" id="1_d4av2"]
+[ext_resource type="Texture2D" uid="uid://cwjth2qf1bukn" path="res://picture/Tiles/Characters/tile_0014.png" id="2_spydo"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jsucb"]
+radius = 38.327538
+
+[node name="Item" type="Area2D" unique_id=949408714]
+script = ExtResource("1_d4av2")
+
+[node name="fins" type="Sprite2D" parent="." unique_id=843508273]
+position = Vector2(437.75003, 352.5)
+scale = Vector2(3.1874995, 3.5416682)
+texture = ExtResource("2_spydo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1365334768]
+position = Vector2(437, 354)
+shape = SubResource("CircleShape2D_jsucb")

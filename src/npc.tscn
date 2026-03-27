@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://blsvcflfekghc"]
+
+[ext_resource type="Texture2D" uid="uid://c7ohxgeeyih7x" path="res://picture/Tiles/Characters/tile_0026.png" id="1_6vcyd"]
+[ext_resource type="Script" uid="uid://c7qtaok80xwo4" path="res://src/npcCode.gd" id="1_sha5v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a3p7v"]
+size = Vector2(126, 85.5)
+
+[node name="npc" type="Area2D" unique_id=1708918407]
+script = ExtResource("1_sha5v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=170102843]
+position = Vector2(555, 308)
+shape = SubResource("RectangleShape2D_a3p7v")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1486258476]
+position = Vector2(558, 303)
+scale = Vector2(5.895832, 5.4166684)
+texture = ExtResource("1_6vcyd")
+
+[node name="Dialog" type="Control" parent="." unique_id=112328906]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 502.0
+offset_top = 203.0
+offset_right = 615.0
+offset_bottom = 258.0
+
+[node name="Label" type="Label" parent="Dialog" unique_id=1577036698]
+layout_mode = 0
+offset_right = 113.0
+offset_bottom = 54.0
